@@ -28,106 +28,113 @@
     "in_repo_only_reference_pool_size": 85
   },
   "summary": {
-    "issues_in_source": 70,
-    "issues_considered": 70,
-    "issues_skipped_no_java_targets": 6,
+    "issues_in_source": 58,
+    "issues_considered": 58,
+    "issues_skipped_no_java_targets": 2,
     "stopped_early_by_user": false,
     "stop_reason": null,
-    "issues_evaluated": 63,
+    "issues_evaluated": 55,
     "issues_with_errors": 1,
     "micro": {
-      "true_positives": 52,
-      "false_positives": 38,
-      "false_negatives": 220,
-      "precision": 0.5777777777777777,
-      "recall": 0.19117647058823528,
-      "f1": 0.287292817679558
+      "true_positives": 51,
+      "false_positives": 28,
+      "false_negatives": 154,
+      "precision": 0.6455696202531646,
+      "recall": 0.24878048780487805,
+      "f1": 0.35915492957746475
     },
     "macro": {
-      "precision": 0.46164021164021163,
-      "recall": 0.2351851851851852,
-      "f1": 0.29138242709671286
+      "precision": 0.5106060606060606,
+      "recall": 0.26484848484848483,
+      "f1": 0.32649259831078015
     },
     "confidence_interval_95": {
       "bootstrap_samples": 1000,
       "bootstrap_seed": 42,
       "micro": {
         "precision": {
-          "lower": 0.4166666666666667,
-          "upper": 0.7381113256113256
+          "lower": 0.4761759581881533,
+          "upper": 0.8105530129672005
         },
         "recall": {
-          "lower": 0.11522965248621578,
-          "upper": 0.2896074054621849
+          "lower": 0.17119568104547386,
+          "upper": 0.34977948572460216
         },
         "f1": {
-          "lower": 0.18478386153190499,
-          "upper": 0.40394735140866017
+          "lower": 0.2535983981693363,
+          "upper": 0.47518193031144
         }
       },
       "macro": {
         "precision": {
-          "lower": 0.34388227513227515,
-          "upper": 0.5833333333333334
+          "lower": 0.38784090909090907,
+          "upper": 0.630340909090909
         },
         "recall": {
-          "lower": 0.16900793650793652,
-          "upper": 0.30874338624338626
+          "lower": 0.18692424242424244,
+          "upper": 0.3436590909090909
         },
         "f1": {
-          "lower": 0.2117696324839182,
-          "upper": 0.3718472995258709
+          "lower": 0.23574803227075955,
+          "upper": 0.4135947461629279
         }
       }
     },
     "in_repo_only": {
       "enabled": true,
-      "issues_with_in_repo_metrics": 63,
-      "issues_with_in_repo_targets": 60,
-      "issues_without_in_repo_targets": 3,
-      "issues_evaluated": 60,
+      "issues_with_in_repo_metrics": 55,
+      "issues_with_in_repo_targets": 55,
+      "issues_without_in_repo_targets": 0,
+      "issues_evaluated": 55,
+      "original_expected_java_files_total": 205,
+      "retained_expected_java_files_total": 199,
+      "expected_java_files_total": 205,
+      "expected_java_files_in_repo_total": 199,
+      "discarded_expected_java_files_total": 6,
+      "discarded_expected_java_files_ratio": 0.02926829268292683,
+      "issues_with_discarded_expected_java_files": 3,
       "micro": {
-        "true_positives": 53,
-        "false_positives": 30,
-        "false_negatives": 199,
-        "precision": 0.6385542168674698,
-        "recall": 0.21031746031746032,
-        "f1": 0.3164179104477612
+        "true_positives": 51,
+        "false_positives": 28,
+        "false_negatives": 148,
+        "precision": 0.6455696202531646,
+        "recall": 0.2562814070351759,
+        "f1": 0.3669064748201439
       },
       "macro": {
-        "precision": 0.5013888888888889,
-        "recall": 0.2511111111111111,
-        "f1": 0.31261821511821514
+        "precision": 0.5106060606060606,
+        "recall": 0.26484848484848483,
+        "f1": 0.32649259831078015
       },
       "confidence_interval_95": {
         "bootstrap_samples": 1000,
         "bootstrap_seed": 43,
         "micro": {
           "precision": {
-            "lower": 0.48777191825972316,
-            "upper": 0.7922077922077922
+            "lower": 0.4755616174582798,
+            "upper": 0.8125171703296703
           },
           "recall": {
-            "lower": 0.13450999155643117,
-            "upper": 0.3122841051314142
+            "lower": 0.1774193548387097,
+            "upper": 0.3497640943622551
           },
           "f1": {
-            "lower": 0.2142656500802568,
-            "upper": 0.4355906874311782
+            "lower": 0.26807320024198433,
+            "upper": 0.4765731298632186
           }
         },
         "macro": {
           "precision": {
-            "lower": 0.3875,
-            "upper": 0.6291666666666667
+            "lower": 0.3878787878787879,
+            "upper": 0.6333333333333334
           },
           "recall": {
-            "lower": 0.18277083333333335,
-            "upper": 0.32278472222222226
+            "lower": 0.19241666666666668,
+            "upper": 0.3418333333333334
           },
           "f1": {
-            "lower": 0.23612261349761351,
-            "upper": 0.390611901986902
+            "lower": 0.24362996851633217,
+            "upper": 0.4119761904761905
           }
         }
       }
@@ -562,59 +569,6 @@
       "prompt_exact_passed_to_graphrag_llm": "Issue title:\nIssue with JSONObject::similar\n\nIssue description:\nAfter upgrading from 20200518 to 20210307 some of our tests that are using JSONObject::similar started to fail.\r\n\r\nThis case reproduces the problem:\r\n\r\n```\r\n        JSONObject a = new JSONObject();\r\n        a.put(\"a\", 1.1);\r\n        JSONObject b = new JSONObject(\"{\\\"a\\\":1.1}\");\r\n        System.out.println(\"a: \" + a.toString(0));\r\n        System.out.println(\"b: \" + b.toString(0));\r\n        System.out.println(a.similar(b));\r\n```\r\n\r\nThis creates two JSONObjects whose value is just `{\"a\":1.1}`.\r\n\r\nThe output of this snippet on 20200518 is\r\n```\r\na: {\"a\":1.1}\r\nb: {\"a\":1.1}\r\ntrue\r\n```\r\n\r\nbut on version 20210307 the similar call suddenly returns false, even though the string representations of the objects are the same:\r\n```\r\na: {\"a\":1.1}\r\nb: {\"a\":1.1}\r\nfalse\r\n```\n\nRequired pre-prompt:\nMANDATORY OUTPUT FORMAT:\nFollow STRICTLY the response_type specification below:\n{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.\nNo markdown and no extra text outside this format.\n\nTask:\nIdentify the Java class file paths impacted by the issue resolution. Use only paths ending with .java in the required JSON schema."
     },
     {
-      "issue_number": 641,
-      "issue_title": "Integrate fuzzing into JSON-java by way of OSS-fuzz",
-      "issue_url": "https://github.com/stleary/JSON-java/issues/641",
-      "status": "ok",
-      "error": null,
-      "query": "Issue title:\nIntegrate fuzzing into JSON-java by way of OSS-fuzz\n\nIssue description:\nHi!\r\n\r\nI was wondering if you would be interested in getting JSON-java fuzzed by OSS-Fuzz? Fuzzing is a technique for stress-testing applications and OSS-Fuzz is a free service run by Google for fuzzing important open source projects, and it would be great to get JSON-java integrated with OSS-Fuzz. OSS-Fuzz will run the fuzzers continuously and report back with bug reports when bugs are found. These reports will have full stack traces, input triggers and more. If you are interested, then the only thing needed is an email(s) connected to a Google account that can be used for receiving the bugs reports, which can be put in the configuration file (`project.yaml`) over at the OSS-Fuzz repository.\r\n\r\nI have set up an initial integration with OSS-Fuzz here: https://github.com/google/oss-fuzz/pull/6733 and this PR on the OSS-Fuzz repository includes a simple initial fuzzer. We can always extend with more fuzzers if you are happy to integrate. I would just need an email and then get this PR merged, following that we should be good to go and down the line we can also migrate fuzzers from OSS-Fuzz to JSON-java owns repository.\n\nRequired pre-prompt:\nMANDATORY OUTPUT FORMAT:\nFollow STRICTLY the response_type specification below:\n{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.\nNo markdown and no extra text outside this format.\n\nTask:\nIdentify the Java class file paths impacted by the issue resolution. Use only paths ending with .java in the required JSON schema.",
-      "expected_java_files": [
-        "projects/json-java/JsonJavaFuzzer.java"
-      ],
-      "expected_java_files_count": 1,
-      "predicted_classes": [
-        "path:jsonarray.java",
-        "path:jsonpointer.java",
-        "path:jsonstringer.java",
-        "path:jsonwriter.java"
-      ],
-      "predicted_classes_count": 4,
-      "true_positives": 0,
-      "false_positives": 4,
-      "false_negatives": 1,
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1": 0.0,
-      "command": [
-        "/Users/benoit.verhaeghe/Documents/AI4Code/GraphRAG/graphrag_json-java_moose/.venv/bin/graphrag",
-        "query",
-        "--root",
-        ".",
-        "--method",
-        "drift",
-        "--data",
-        "./output",
-        "--response-type",
-        "{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.",
-        "Issue title:\nIntegrate fuzzing into JSON-java by way of OSS-fuzz\n\nIssue description:\nHi!\r\n\r\nI was wondering if you would be interested in getting JSON-java fuzzed by OSS-Fuzz? Fuzzing is a technique for stress-testing applications and OSS-Fuzz is a free service run by Google for fuzzing important open source projects, and it would be great to get JSON-java integrated with OSS-Fuzz. OSS-Fuzz will run the fuzzers continuously and report back with bug reports when bugs are found. These reports will have full stack traces, input triggers and more. If you are interested, then the only thing needed is an email(s) connected to a Google account that can be used for receiving the bugs reports, which can be put in the configuration file (`project.yaml`) over at the OSS-Fuzz repository.\r\n\r\nI have set up an initial integration with OSS-Fuzz here: https://github.com/google/oss-fuzz/pull/6733 and this PR on the OSS-Fuzz repository includes a simple initial fuzzer. We can always extend with more fuzzers if you are happy to integrate. I would just need an email and then get this PR merged, following that we should be good to go and down the line we can also migrate fuzzers from OSS-Fuzz to JSON-java owns repository.\n\nRequired pre-prompt:\nMANDATORY OUTPUT FORMAT:\nFollow STRICTLY the response_type specification below:\n{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.\nNo markdown and no extra text outside this format.\n\nTask:\nIdentify the Java class file paths impacted by the issue resolution. Use only paths ending with .java in the required JSON schema."
-      ],
-      "request_url": null,
-      "request_payload": null,
-      "llm_content": null,
-      "raw_response": "{\"classes\":[{\"path\":\"org.json.JSONWriter.java\"},{\"path\":\"org.json.JSONStringer.java\"},{\"path\":\"org.json.JSONArray.java\"},{\"path\":\"org.json.JSONPointer.java\"}]}",
-      "in_repo_only": {
-        "expected_java_files": [],
-        "expected_java_files_count": 0,
-        "true_positives": 0,
-        "false_positives": 4,
-        "false_negatives": 0,
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0
-      },
-      "prompt_exact_passed_to_graphrag_llm": "Issue title:\nIntegrate fuzzing into JSON-java by way of OSS-fuzz\n\nIssue description:\nHi!\r\n\r\nI was wondering if you would be interested in getting JSON-java fuzzed by OSS-Fuzz? Fuzzing is a technique for stress-testing applications and OSS-Fuzz is a free service run by Google for fuzzing important open source projects, and it would be great to get JSON-java integrated with OSS-Fuzz. OSS-Fuzz will run the fuzzers continuously and report back with bug reports when bugs are found. These reports will have full stack traces, input triggers and more. If you are interested, then the only thing needed is an email(s) connected to a Google account that can be used for receiving the bugs reports, which can be put in the configuration file (`project.yaml`) over at the OSS-Fuzz repository.\r\n\r\nI have set up an initial integration with OSS-Fuzz here: https://github.com/google/oss-fuzz/pull/6733 and this PR on the OSS-Fuzz repository includes a simple initial fuzzer. We can always extend with more fuzzers if you are happy to integrate. I would just need an email and then get this PR merged, following that we should be good to go and down the line we can also migrate fuzzers from OSS-Fuzz to JSON-java owns repository.\n\nRequired pre-prompt:\nMANDATORY OUTPUT FORMAT:\nFollow STRICTLY the response_type specification below:\n{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.\nNo markdown and no extra text outside this format.\n\nTask:\nIdentify the Java class file paths impacted by the issue resolution. Use only paths ending with .java in the required JSON schema."
-    },
-    {
       "issue_number": 649,
       "issue_title": "Suggestion: more helpful wrong-type errors",
       "issue_url": "https://github.com/stleary/JSON-java/issues/649",
@@ -908,59 +862,6 @@
       "prompt_exact_passed_to_graphrag_llm": "Issue title:\nXML.toJSONObject - xml content trimmed\n\nIssue description:\nwhen create a JSONObject from XML String like \r\n\r\n`<?xml version=\"1.0\" encoding=\"utf-8\"?><tagA>  :  </tagA>`\r\n\r\nspaces at then begin and at the end of string are trimmed\r\n\r\n```\r\n\tpublic static void main(String[] args) {\r\n\t\tString xml = \"<?xml version=\\\"1.0\\\" encoding=\\\"utf-8\\\"?><tagA>  :</tagA>\";\r\n\t\tJSONObject jo = XML.toJSONObject(xml, true);\r\n\t\tSystem.out.println(\"Test 1\");\r\n\t\tSystem.out.println(jo.toString());\r\n\r\n\t\txml = \"<?xml version=\\\"1.0\\\" encoding=\\\"utf-8\\\"?><tagA>  :  </tagA>\";\r\n\t\tjo = XML.toJSONObject(xml, true);\r\n\t\tSystem.out.println(\"Test 2\");\r\n\t\tSystem.out.println(jo.toString());\r\n\r\n\t\txml = \"<?xml version=\\\"1.0\\\" encoding=\\\"utf-8\\\"?><tagA>:  </tagA>\";\r\n\t\tjo = XML.toJSONObject(xml, true);\r\n\t\tSystem.out.println(\"Test 3\");\r\n\t\tSystem.out.println(jo.toString());\r\n\t}\r\n```\r\n\r\n\r\noutput\r\n```\r\nTest 1\r\n{\"tagA\":\":\"}\r\nTest 2\r\n{\"tagA\":\":\"}\r\nTest 3\r\n{\"tagA\":\":\"}\r\n\r\n```\r\n\r\nis possible add a parameter to avoid trimming ?\r\n\r\ni think that method involved is nextContent() of XMLTokener.java\n\nRequired pre-prompt:\nMANDATORY OUTPUT FORMAT:\nFollow STRICTLY the response_type specification below:\n{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.\nNo markdown and no extra text outside this format.\n\nTask:\nIdentify the Java class file paths impacted by the issue resolution. Use only paths ending with .java in the required JSON schema."
     },
     {
-      "issue_number": 701,
-      "issue_title": "If the value in map is the map's self, the  new new JSONObject(map) cause StackOverflowError",
-      "issue_url": "https://github.com/stleary/JSON-java/issues/701",
-      "status": "ok",
-      "error": null,
-      "query": "Issue title:\nIf the value in map is the map's self, the  new new JSONObject(map) cause StackOverflowError\n\nIssue description:\npoc as follw:\r\n\r\n>`  \r\n Map<Object,Object> a=new HashMap<>();\r\n        a.put(\" \",a);\r\n        JSONObject A=new JSONObject(a);\r\n`\n\nRequired pre-prompt:\nMANDATORY OUTPUT FORMAT:\nFollow STRICTLY the response_type specification below:\n{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.\nNo markdown and no extra text outside this format.\n\nTask:\nIdentify the Java class file paths impacted by the issue resolution. Use only paths ending with .java in the required JSON schema.",
-      "expected_java_files": [
-        "src/main/java/org/codehaus/jettison/json/JSONArray.java",
-        "src/main/java/org/codehaus/jettison/json/JSONObject.java",
-        "src/main/java/org/codehaus/jettison/json/JSONTokener.java",
-        "src/test/java/org/codehaus/jettison/json/JSONObjectTest.java"
-      ],
-      "expected_java_files_count": 4,
-      "predicted_classes": [
-        "path:jsonobject.java"
-      ],
-      "predicted_classes_count": 1,
-      "true_positives": 1,
-      "false_positives": 0,
-      "false_negatives": 3,
-      "precision": 1.0,
-      "recall": 0.25,
-      "f1": 0.4,
-      "command": [
-        "/Users/benoit.verhaeghe/Documents/AI4Code/GraphRAG/graphrag_json-java_moose/.venv/bin/graphrag",
-        "query",
-        "--root",
-        ".",
-        "--method",
-        "drift",
-        "--data",
-        "./output",
-        "--response-type",
-        "{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.",
-        "Issue title:\nIf the value in map is the map's self, the  new new JSONObject(map) cause StackOverflowError\n\nIssue description:\npoc as follw:\r\n\r\n>`  \r\n Map<Object,Object> a=new HashMap<>();\r\n        a.put(\" \",a);\r\n        JSONObject A=new JSONObject(a);\r\n`\n\nRequired pre-prompt:\nMANDATORY OUTPUT FORMAT:\nFollow STRICTLY the response_type specification below:\n{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.\nNo markdown and no extra text outside this format.\n\nTask:\nIdentify the Java class file paths impacted by the issue resolution. Use only paths ending with .java in the required JSON schema."
-      ],
-      "request_url": null,
-      "request_payload": null,
-      "llm_content": null,
-      "raw_response": "{\"classes\":[{\"path\":\"JSONObject.java\"}]}",
-      "in_repo_only": {
-        "expected_java_files": [],
-        "expected_java_files_count": 0,
-        "true_positives": 0,
-        "false_positives": 1,
-        "false_negatives": 0,
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0
-      },
-      "prompt_exact_passed_to_graphrag_llm": "Issue title:\nIf the value in map is the map's self, the  new new JSONObject(map) cause StackOverflowError\n\nIssue description:\npoc as follw:\r\n\r\n>`  \r\n Map<Object,Object> a=new HashMap<>();\r\n        a.put(\" \",a);\r\n        JSONObject A=new JSONObject(a);\r\n`\n\nRequired pre-prompt:\nMANDATORY OUTPUT FORMAT:\nFollow STRICTLY the response_type specification below:\n{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.\nNo markdown and no extra text outside this format.\n\nTask:\nIdentify the Java class file paths impacted by the issue resolution. Use only paths ending with .java in the required JSON schema."
-    },
-    {
       "issue_number": 713,
       "issue_title": "JSONObject constructors do not check for non-finite numbers",
       "issue_url": "https://github.com/stleary/JSON-java/issues/713",
@@ -1187,68 +1088,6 @@
       "prompt_exact_passed_to_graphrag_llm": "Issue title:\nConfigure Java 11 as the minimum required version\n\nIssue description:\nI suggest establishing Java 11 as the minimum required version for the library.\r\n\r\nhttps://github.com/stleary/JSON-java/pull/741\n\nRequired pre-prompt:\nMANDATORY OUTPUT FORMAT:\nFollow STRICTLY the response_type specification below:\n{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.\nNo markdown and no extra text outside this format.\n\nTask:\nIdentify the Java class file paths impacted by the issue resolution. Use only paths ending with .java in the required JSON schema."
     },
     {
-      "issue_number": 743,
-      "issue_title": "Stack overflow error caused by json-java serialization Map",
-      "issue_url": "https://github.com/stleary/JSON-java/issues/743",
-      "status": "ok",
-      "error": null,
-      "query": "Issue title:\nStack overflow error caused by json-java serialization Map\n\nIssue description:\n# Stack overflow error caused by json-java serialization Map\r\n\r\n## Description\r\n\r\njson-java before v20230227 was discovered to contain a stack overflow via the map parameter. This vulnerability allows attackers to cause a Denial of Service (DoS) via a crafted string.\r\n\r\n## Error Log\r\n\r\n```\r\nException in thread \"main\" java.lang.StackOverflowError\r\n\tat org.json.JSONObject.<init>(JSONObject.java:284)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2480)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2452)\r\n\tat org.json.JSONObject.<init>(JSONObject.java:291)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2480)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2452)\r\n\tat org.json.JSONObject.<init>(JSONObject.java:291)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2480)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2452)\r\n\tat org.json.JSONObject.<init>(JSONObject.java:291)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2480)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2452)\r\n\tat org.json.JSONObject.<init>(JSONObject.java:291)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2480)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2452)\r\n\tat org.json.JSONObject.<init>(JSONObject.java:291)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2480)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2452)\r\n\tat org.json.JSONObject.<init>(JSONObject.java:291)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2480)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2452)\r\n\tat org.json.JSONObject.<init>(JSONObject.java:291)\r\n```\r\n\r\n## PoC\r\n```xml\r\n        <dependency>\r\n            <groupId>org.json</groupId>\r\n            <artifactId>json</artifactId>\r\n            <version>20230227</version>\r\n        </dependency>\r\n```\r\n\r\n\r\n```java\r\nimport org.json.JSONObject;\r\n\r\nimport java.util.HashMap;\r\n\r\npublic class PoC2 {\r\n\r\n    public static void main(String[] args) {\r\n        HashMap<String,Object> map=new HashMap<>();\r\n        map.put(\"t\",map);\r\n        JSONObject jsonObject = new JSONObject(map);\r\n        String jsonString = jsonObject.toString();\r\n    }\r\n}\r\n```\r\n\r\n## Rectification Solution\r\n1. Refer to the solution of jackson-databind: Add the depth variable to record the current parsing depth. If the parsing depth exceeds a certain threshold, an exception is thrown. (https://github.com/FasterXML/jackson-databind/commit/fcfc4998ec23f0b1f7f8a9521c2b317b6c25892b)\r\n\r\n2. Refer to the GSON solution: Change the recursive processing on deeply nested arrays or JSON objects to stack+iteration processing.(（https://github.com/google/gson/commit/2d01d6a20f39881c692977564c1ea591d9f39027）)\r\n\r\n## References\r\n\r\n1. https://github.com/jettison-json/jettison/issues/52 \r\n2. https://github.com/jettison-json/jettison/pull/53/files\n\nRequired pre-prompt:\nMANDATORY OUTPUT FORMAT:\nFollow STRICTLY the response_type specification below:\n{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.\nNo markdown and no extra text outside this format.\n\nTask:\nIdentify the Java class file paths impacted by the issue resolution. Use only paths ending with .java in the required JSON schema.",
-      "expected_java_files": [
-        "src/main/java/org/codehaus/jettison/json/JSONArray.java",
-        "src/main/java/org/codehaus/jettison/json/JSONObject.java",
-        "src/main/java/org/codehaus/jettison/json/JSONTokener.java",
-        "src/main/java/org/json/JSONArray.java",
-        "src/main/java/org/json/JSONObject.java",
-        "src/main/java/org/json/JSONParserConfiguration.java",
-        "src/test/java/org/codehaus/jettison/json/JSONObjectTest.java",
-        "src/test/java/org/json/junit/JSONArrayTest.java",
-        "src/test/java/org/json/junit/JSONObjectTest.java"
-      ],
-      "expected_java_files_count": 9,
-      "predicted_classes": [],
-      "predicted_classes_count": 0,
-      "true_positives": 0,
-      "false_positives": 0,
-      "false_negatives": 9,
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1": 0.0,
-      "command": [
-        "/Users/benoit.verhaeghe/Documents/AI4Code/GraphRAG/graphrag_json-java_moose/.venv/bin/graphrag",
-        "query",
-        "--root",
-        ".",
-        "--method",
-        "drift",
-        "--data",
-        "./output",
-        "--response-type",
-        "{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.",
-        "Issue title:\nStack overflow error caused by json-java serialization Map\n\nIssue description:\n# Stack overflow error caused by json-java serialization Map\r\n\r\n## Description\r\n\r\njson-java before v20230227 was discovered to contain a stack overflow via the map parameter. This vulnerability allows attackers to cause a Denial of Service (DoS) via a crafted string.\r\n\r\n## Error Log\r\n\r\n```\r\nException in thread \"main\" java.lang.StackOverflowError\r\n\tat org.json.JSONObject.<init>(JSONObject.java:284)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2480)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2452)\r\n\tat org.json.JSONObject.<init>(JSONObject.java:291)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2480)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2452)\r\n\tat org.json.JSONObject.<init>(JSONObject.java:291)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2480)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2452)\r\n\tat org.json.JSONObject.<init>(JSONObject.java:291)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2480)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2452)\r\n\tat org.json.JSONObject.<init>(JSONObject.java:291)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2480)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2452)\r\n\tat org.json.JSONObject.<init>(JSONObject.java:291)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2480)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2452)\r\n\tat org.json.JSONObject.<init>(JSONObject.java:291)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2480)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2452)\r\n\tat org.json.JSONObject.<init>(JSONObject.java:291)\r\n```\r\n\r\n## PoC\r\n```xml\r\n        <dependency>\r\n            <groupId>org.json</groupId>\r\n            <artifactId>json</artifactId>\r\n            <version>20230227</version>\r\n        </dependency>\r\n```\r\n\r\n\r\n```java\r\nimport org.json.JSONObject;\r\n\r\nimport java.util.HashMap;\r\n\r\npublic class PoC2 {\r\n\r\n    public static void main(String[] args) {\r\n        HashMap<String,Object> map=new HashMap<>();\r\n        map.put(\"t\",map);\r\n        JSONObject jsonObject = new JSONObject(map);\r\n        String jsonString = jsonObject.toString();\r\n    }\r\n}\r\n```\r\n\r\n## Rectification Solution\r\n1. Refer to the solution of jackson-databind: Add the depth variable to record the current parsing depth. If the parsing depth exceeds a certain threshold, an exception is thrown. (https://github.com/FasterXML/jackson-databind/commit/fcfc4998ec23f0b1f7f8a9521c2b317b6c25892b)\r\n\r\n2. Refer to the GSON solution: Change the recursive processing on deeply nested arrays or JSON objects to stack+iteration processing.(（https://github.com/google/gson/commit/2d01d6a20f39881c692977564c1ea591d9f39027）)\r\n\r\n## References\r\n\r\n1. https://github.com/jettison-json/jettison/issues/52 \r\n2. https://github.com/jettison-json/jettison/pull/53/files\n\nRequired pre-prompt:\nMANDATORY OUTPUT FORMAT:\nFollow STRICTLY the response_type specification below:\n{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.\nNo markdown and no extra text outside this format.\n\nTask:\nIdentify the Java class file paths impacted by the issue resolution. Use only paths ending with .java in the required JSON schema."
-      ],
-      "request_url": null,
-      "request_payload": null,
-      "llm_content": null,
-      "raw_response": "{\"classes\":[]}",
-      "in_repo_only": {
-        "expected_java_files": [
-          "src/main/java/org/json/JSONArray.java",
-          "src/main/java/org/json/JSONObject.java",
-          "src/main/java/org/json/JSONParserConfiguration.java",
-          "src/test/java/org/json/junit/JSONArrayTest.java",
-          "src/test/java/org/json/junit/JSONObjectTest.java"
-        ],
-        "expected_java_files_count": 5,
-        "true_positives": 0,
-        "false_positives": 0,
-        "false_negatives": 5,
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0
-      },
-      "prompt_exact_passed_to_graphrag_llm": "Issue title:\nStack overflow error caused by json-java serialization Map\n\nIssue description:\n# Stack overflow error caused by json-java serialization Map\r\n\r\n## Description\r\n\r\njson-java before v20230227 was discovered to contain a stack overflow via the map parameter. This vulnerability allows attackers to cause a Denial of Service (DoS) via a crafted string.\r\n\r\n## Error Log\r\n\r\n```\r\nException in thread \"main\" java.lang.StackOverflowError\r\n\tat org.json.JSONObject.<init>(JSONObject.java:284)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2480)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2452)\r\n\tat org.json.JSONObject.<init>(JSONObject.java:291)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2480)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2452)\r\n\tat org.json.JSONObject.<init>(JSONObject.java:291)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2480)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2452)\r\n\tat org.json.JSONObject.<init>(JSONObject.java:291)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2480)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2452)\r\n\tat org.json.JSONObject.<init>(JSONObject.java:291)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2480)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2452)\r\n\tat org.json.JSONObject.<init>(JSONObject.java:291)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2480)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2452)\r\n\tat org.json.JSONObject.<init>(JSONObject.java:291)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2480)\r\n\tat org.json.JSONObject.wrap(JSONObject.java:2452)\r\n\tat org.json.JSONObject.<init>(JSONObject.java:291)\r\n```\r\n\r\n## PoC\r\n```xml\r\n        <dependency>\r\n            <groupId>org.json</groupId>\r\n            <artifactId>json</artifactId>\r\n            <version>20230227</version>\r\n        </dependency>\r\n```\r\n\r\n\r\n```java\r\nimport org.json.JSONObject;\r\n\r\nimport java.util.HashMap;\r\n\r\npublic class PoC2 {\r\n\r\n    public static void main(String[] args) {\r\n        HashMap<String,Object> map=new HashMap<>();\r\n        map.put(\"t\",map);\r\n        JSONObject jsonObject = new JSONObject(map);\r\n        String jsonString = jsonObject.toString();\r\n    }\r\n}\r\n```\r\n\r\n## Rectification Solution\r\n1. Refer to the solution of jackson-databind: Add the depth variable to record the current parsing depth. If the parsing depth exceeds a certain threshold, an exception is thrown. (https://github.com/FasterXML/jackson-databind/commit/fcfc4998ec23f0b1f7f8a9521c2b317b6c25892b)\r\n\r\n2. Refer to the GSON solution: Change the recursive processing on deeply nested arrays or JSON objects to stack+iteration processing.(（https://github.com/google/gson/commit/2d01d6a20f39881c692977564c1ea591d9f39027）)\r\n\r\n## References\r\n\r\n1. https://github.com/jettison-json/jettison/issues/52 \r\n2. https://github.com/jettison-json/jettison/pull/53/files\n\nRequired pre-prompt:\nMANDATORY OUTPUT FORMAT:\nFollow STRICTLY the response_type specification below:\n{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.\nNo markdown and no extra text outside this format.\n\nTask:\nIdentify the Java class file paths impacted by the issue resolution. Use only paths ending with .java in the required JSON schema."
-    },
-    {
       "issue_number": 745,
       "issue_title": "org.json.junit.XMLTest.testIssue537CaseSensitiveHexEscapeFullFile fails",
       "issue_url": "https://github.com/stleary/JSON-java/issues/745",
@@ -1359,192 +1198,6 @@
       "prompt_exact_passed_to_graphrag_llm": "Issue title:\nCompatibility with Java 17\n\nIssue description:\nHello,\r\n\r\nI want to use latest version (20230227) of JSON-Java in my project, is it compatible with Java 17?\r\n\r\nRight now document says as below - https://github.com/stleary/JSON-java/\r\n **> Designed and tested to use on Java versions 1.6 - 1.11**\r\n\r\nPlease suggest the way forward.\r\n\r\nRgds,\r\nKamal\n\nRequired pre-prompt:\nMANDATORY OUTPUT FORMAT:\nFollow STRICTLY the response_type specification below:\n{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.\nNo markdown and no extra text outside this format.\n\nTask:\nIdentify the Java class file paths impacted by the issue resolution. Use only paths ending with .java in the required JSON schema."
     },
     {
-      "issue_number": 756,
-      "issue_title": "Update License information in the wiki",
-      "issue_url": "https://github.com/stleary/JSON-java/issues/756",
-      "status": "ok",
-      "error": null,
-      "query": "Issue title:\nUpdate License information in the wiki\n\nIssue description:\nhttps://github.com/stleary/JSON-java/pull/688 and https://github.com/stleary/JSON-java/issues/686 changed the license but https://github.com/stleary/JSON-java/wiki/The-JSON-Java-license still refers to the old license. \r\n\r\nThere is also a non functional link in https://github.com/stleary/JSON-java/wiki/FAQ\r\n - [Can you change the license to remove the \"The Software shall be used for Good, not Evil.\" line?](https://github.com/stleary/JSON-java/wiki/FAQ#can-you-change-the-license-to-remove-the-the-software-shall-be-used-for-good-not-evil-line)\n\nRequired pre-prompt:\nMANDATORY OUTPUT FORMAT:\nFollow STRICTLY the response_type specification below:\n{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.\nNo markdown and no extra text outside this format.\n\nTask:\nIdentify the Java class file paths impacted by the issue resolution. Use only paths ending with .java in the required JSON schema.",
-      "expected_java_files": [
-        "src/main/java/org/json/CDL.java",
-        "src/main/java/org/json/Cookie.java",
-        "src/main/java/org/json/CookieList.java",
-        "src/main/java/org/json/HTTP.java",
-        "src/main/java/org/json/HTTPTokener.java",
-        "src/main/java/org/json/JSONArray.java",
-        "src/main/java/org/json/JSONException.java",
-        "src/main/java/org/json/JSONML.java",
-        "src/main/java/org/json/JSONObject.java",
-        "src/main/java/org/json/JSONPointer.java",
-        "src/main/java/org/json/JSONPointerException.java",
-        "src/main/java/org/json/JSONPropertyIgnore.java",
-        "src/main/java/org/json/JSONPropertyName.java",
-        "src/main/java/org/json/JSONString.java",
-        "src/main/java/org/json/JSONStringer.java",
-        "src/main/java/org/json/JSONTokener.java",
-        "src/main/java/org/json/JSONWriter.java",
-        "src/main/java/org/json/Property.java",
-        "src/main/java/org/json/XML.java",
-        "src/main/java/org/json/XMLParserConfiguration.java",
-        "src/main/java/org/json/XMLTokener.java",
-        "src/main/java/org/json/XMLXsiTypeConverter.java",
-        "src/test/java/org/json/junit/CDLTest.java",
-        "src/test/java/org/json/junit/CookieListTest.java",
-        "src/test/java/org/json/junit/CookieTest.java",
-        "src/test/java/org/json/junit/EnumTest.java",
-        "src/test/java/org/json/junit/HTTPTest.java",
-        "src/test/java/org/json/junit/JSONArrayTest.java",
-        "src/test/java/org/json/junit/JSONMLTest.java",
-        "src/test/java/org/json/junit/JSONObjectLocaleTest.java",
-        "src/test/java/org/json/junit/JSONObjectTest.java",
-        "src/test/java/org/json/junit/JSONPointerTest.java",
-        "src/test/java/org/json/junit/JSONStringTest.java",
-        "src/test/java/org/json/junit/JSONStringerTest.java",
-        "src/test/java/org/json/junit/JSONTokenerTest.java",
-        "src/test/java/org/json/junit/PropertyTest.java",
-        "src/test/java/org/json/junit/Util.java",
-        "src/test/java/org/json/junit/XMLConfigurationTest.java",
-        "src/test/java/org/json/junit/XMLTest.java"
-      ],
-      "expected_java_files_count": 39,
-      "predicted_classes": [],
-      "predicted_classes_count": 0,
-      "true_positives": 0,
-      "false_positives": 0,
-      "false_negatives": 39,
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1": 0.0,
-      "command": [
-        "/Users/benoit.verhaeghe/Documents/AI4Code/GraphRAG/graphrag_json-java_moose/.venv/bin/graphrag",
-        "query",
-        "--root",
-        ".",
-        "--method",
-        "drift",
-        "--data",
-        "./output",
-        "--response-type",
-        "{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.",
-        "Issue title:\nUpdate License information in the wiki\n\nIssue description:\nhttps://github.com/stleary/JSON-java/pull/688 and https://github.com/stleary/JSON-java/issues/686 changed the license but https://github.com/stleary/JSON-java/wiki/The-JSON-Java-license still refers to the old license. \r\n\r\nThere is also a non functional link in https://github.com/stleary/JSON-java/wiki/FAQ\r\n - [Can you change the license to remove the \"The Software shall be used for Good, not Evil.\" line?](https://github.com/stleary/JSON-java/wiki/FAQ#can-you-change-the-license-to-remove-the-the-software-shall-be-used-for-good-not-evil-line)\n\nRequired pre-prompt:\nMANDATORY OUTPUT FORMAT:\nFollow STRICTLY the response_type specification below:\n{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.\nNo markdown and no extra text outside this format.\n\nTask:\nIdentify the Java class file paths impacted by the issue resolution. Use only paths ending with .java in the required JSON schema."
-      ],
-      "request_url": null,
-      "request_payload": null,
-      "llm_content": null,
-      "raw_response": "{\"classes\":[]}",
-      "in_repo_only": {
-        "expected_java_files": [
-          "src/main/java/org/json/CDL.java",
-          "src/main/java/org/json/Cookie.java",
-          "src/main/java/org/json/CookieList.java",
-          "src/main/java/org/json/HTTP.java",
-          "src/main/java/org/json/HTTPTokener.java",
-          "src/main/java/org/json/JSONArray.java",
-          "src/main/java/org/json/JSONException.java",
-          "src/main/java/org/json/JSONML.java",
-          "src/main/java/org/json/JSONObject.java",
-          "src/main/java/org/json/JSONPointer.java",
-          "src/main/java/org/json/JSONPointerException.java",
-          "src/main/java/org/json/JSONPropertyIgnore.java",
-          "src/main/java/org/json/JSONPropertyName.java",
-          "src/main/java/org/json/JSONString.java",
-          "src/main/java/org/json/JSONStringer.java",
-          "src/main/java/org/json/JSONTokener.java",
-          "src/main/java/org/json/JSONWriter.java",
-          "src/main/java/org/json/Property.java",
-          "src/main/java/org/json/XML.java",
-          "src/main/java/org/json/XMLParserConfiguration.java",
-          "src/main/java/org/json/XMLTokener.java",
-          "src/main/java/org/json/XMLXsiTypeConverter.java",
-          "src/test/java/org/json/junit/CDLTest.java",
-          "src/test/java/org/json/junit/CookieListTest.java",
-          "src/test/java/org/json/junit/CookieTest.java",
-          "src/test/java/org/json/junit/EnumTest.java",
-          "src/test/java/org/json/junit/HTTPTest.java",
-          "src/test/java/org/json/junit/JSONArrayTest.java",
-          "src/test/java/org/json/junit/JSONMLTest.java",
-          "src/test/java/org/json/junit/JSONObjectLocaleTest.java",
-          "src/test/java/org/json/junit/JSONObjectTest.java",
-          "src/test/java/org/json/junit/JSONPointerTest.java",
-          "src/test/java/org/json/junit/JSONStringTest.java",
-          "src/test/java/org/json/junit/JSONStringerTest.java",
-          "src/test/java/org/json/junit/JSONTokenerTest.java",
-          "src/test/java/org/json/junit/PropertyTest.java",
-          "src/test/java/org/json/junit/Util.java",
-          "src/test/java/org/json/junit/XMLConfigurationTest.java",
-          "src/test/java/org/json/junit/XMLTest.java"
-        ],
-        "expected_java_files_count": 39,
-        "true_positives": 0,
-        "false_positives": 0,
-        "false_negatives": 39,
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0
-      },
-      "prompt_exact_passed_to_graphrag_llm": "Issue title:\nUpdate License information in the wiki\n\nIssue description:\nhttps://github.com/stleary/JSON-java/pull/688 and https://github.com/stleary/JSON-java/issues/686 changed the license but https://github.com/stleary/JSON-java/wiki/The-JSON-Java-license still refers to the old license. \r\n\r\nThere is also a non functional link in https://github.com/stleary/JSON-java/wiki/FAQ\r\n - [Can you change the license to remove the \"The Software shall be used for Good, not Evil.\" line?](https://github.com/stleary/JSON-java/wiki/FAQ#can-you-change-the-license-to-remove-the-the-software-shall-be-used-for-good-not-evil-line)\n\nRequired pre-prompt:\nMANDATORY OUTPUT FORMAT:\nFollow STRICTLY the response_type specification below:\n{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.\nNo markdown and no extra text outside this format.\n\nTask:\nIdentify the Java class file paths impacted by the issue resolution. Use only paths ending with .java in the required JSON schema."
-    },
-    {
-      "issue_number": 758,
-      "issue_title": "Confusion between `\\0` and EOF can lead to OutOfMemoryError",
-      "issue_url": "https://github.com/stleary/JSON-java/issues/758",
-      "status": "ok",
-      "error": null,
-      "query": "Issue title:\nConfusion between `\\0` and EOF can lead to OutOfMemoryError\n\nIssue description:\n`JSONTokener.next()` [uses](https://github.com/stleary/JSON-java/blob/402db6ad84353c84e4747510a8ac5322b32a8df4/src/main/java/org/json/JSONTokener.java#L182) a 0 return to indicate EOF. But 0 is also returned when an actual `\\0` character is read. In some circumstances that can be used to circumvent parser checks. Parsing untrusted input could then potentially lead to OutOfMemoryError even for quite small input strings.\n\nRequired pre-prompt:\nMANDATORY OUTPUT FORMAT:\nFollow STRICTLY the response_type specification below:\n{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.\nNo markdown and no extra text outside this format.\n\nTask:\nIdentify the Java class file paths impacted by the issue resolution. Use only paths ending with .java in the required JSON schema.",
-      "expected_java_files": [
-        "org/json/JSONObject.java",
-        "org/json/JSONTokener.java",
-        "src/main/java/org/json/JSONObject.java",
-        "src/main/java/org/json/JSONTokener.java",
-        "src/test/java/org/json/junit/JSONArrayTest.java",
-        "src/test/java/org/json/junit/JSONObjectTest.java"
-      ],
-      "expected_java_files_count": 6,
-      "predicted_classes": [
-        "path:jsontokener.java"
-      ],
-      "predicted_classes_count": 1,
-      "true_positives": 0,
-      "false_positives": 1,
-      "false_negatives": 6,
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1": 0.0,
-      "command": [
-        "/Users/benoit.verhaeghe/Documents/AI4Code/GraphRAG/graphrag_json-java_moose/.venv/bin/graphrag",
-        "query",
-        "--root",
-        ".",
-        "--method",
-        "drift",
-        "--data",
-        "./output",
-        "--response-type",
-        "{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.",
-        "Issue title:\nConfusion between `\\0` and EOF can lead to OutOfMemoryError\n\nIssue description:\n`JSONTokener.next()` [uses](https://github.com/stleary/JSON-java/blob/402db6ad84353c84e4747510a8ac5322b32a8df4/src/main/java/org/json/JSONTokener.java#L182) a 0 return to indicate EOF. But 0 is also returned when an actual `\\0` character is read. In some circumstances that can be used to circumvent parser checks. Parsing untrusted input could then potentially lead to OutOfMemoryError even for quite small input strings.\n\nRequired pre-prompt:\nMANDATORY OUTPUT FORMAT:\nFollow STRICTLY the response_type specification below:\n{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.\nNo markdown and no extra text outside this format.\n\nTask:\nIdentify the Java class file paths impacted by the issue resolution. Use only paths ending with .java in the required JSON schema."
-      ],
-      "request_url": null,
-      "request_payload": null,
-      "llm_content": null,
-      "raw_response": "{\"classes\":[{\"path\":\"org.json.JSONTokener.java\"}]}",
-      "in_repo_only": {
-        "expected_java_files": [
-          "src/main/java/org/json/JSONObject.java",
-          "src/main/java/org/json/JSONTokener.java",
-          "src/test/java/org/json/junit/JSONArrayTest.java",
-          "src/test/java/org/json/junit/JSONObjectTest.java"
-        ],
-        "expected_java_files_count": 4,
-        "true_positives": 1,
-        "false_positives": 0,
-        "false_negatives": 3,
-        "precision": 1.0,
-        "recall": 0.25,
-        "f1": 0.4
-      },
-      "prompt_exact_passed_to_graphrag_llm": "Issue title:\nConfusion between `\\0` and EOF can lead to OutOfMemoryError\n\nIssue description:\n`JSONTokener.next()` [uses](https://github.com/stleary/JSON-java/blob/402db6ad84353c84e4747510a8ac5322b32a8df4/src/main/java/org/json/JSONTokener.java#L182) a 0 return to indicate EOF. But 0 is also returned when an actual `\\0` character is read. In some circumstances that can be used to circumvent parser checks. Parsing untrusted input could then potentially lead to OutOfMemoryError even for quite small input strings.\n\nRequired pre-prompt:\nMANDATORY OUTPUT FORMAT:\nFollow STRICTLY the response_type specification below:\n{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.\nNo markdown and no extra text outside this format.\n\nTask:\nIdentify the Java class file paths impacted by the issue resolution. Use only paths ending with .java in the required JSON schema."
-    },
-    {
       "issue_number": 766,
       "issue_title": "Compilation warnings in Java 17",
       "issue_url": "https://github.com/stleary/JSON-java/issues/766",
@@ -1598,66 +1251,6 @@
         "f1": 1.0
       },
       "prompt_exact_passed_to_graphrag_llm": "Issue title:\nCompilation warnings in Java 17\n\nIssue description:\n```\r\n[INFO] Compiling 42 source files with javac [debug target 1.8] to target/test-classes\r\nWarning:  bootstrap class path not set in conjunction with -source 8\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[307,28] Boolean(boolean) in java.lang.Boolean has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[308,29] Boolean(boolean) in java.lang.Boolean has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[[31](https://github.com/stleary/JSON-java/actions/runs/6007074183/job/16416765888?pr=741#step:5:32)1,27] Long(long) in java.lang.Long has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[312,30] Double(double) in java.lang.Double has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[573,28] Boolean(boolean) in java.lang.Boolean has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[574,29] Boolean(boolean) in java.lang.Boolean has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[578,27] Long(long) in java.lang.Long has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[579,30] Double(double) in java.lang.Double has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[999,43] Double(java.lang.String) in java.lang.Double has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[1009,43] Integer(int) in java.lang.Integer has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[1013,43] Long(long) in java.lang.Long has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[1015,38] Long(long) in java.lang.Long has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[1262,31] Double(double) in java.lang.Double has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[1263,31] Double(double) in java.lang.Double has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[1716,21] Double(double) in java.lang.Double has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[1717,21] Double(java.lang.String) in java.lang.Double has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[1720,125] Double(java.lang.String) in java.lang.Double has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[1720,1[37](https://github.com/stleary/JSON-java/actions/runs/6007074183/job/16416765888?pr=741#step:5:38)] Float(float) in java.lang.Float has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[1720,97] Double(double) in java.lang.Double has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[1725,149] Double(double) in java.lang.Double has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[1728,25] Float(float) in java.lang.Float has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[2043,24] Integer(int) in java.lang.Integer has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[2044,24] Integer(int) in java.lang.Integer has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[2045,24] Integer(int) in java.lang.Integer has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[2050,29] Integer(int) in java.lang.Integer has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[2050,45] Integer(int) in java.lang.Integer has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[2050,61] Integer(int) in java.lang.Integer has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[2088,22] Integer(int) in java.lang.Integer has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[2115,24] Integer(int) in java.lang.Integer has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[2116,24] Integer(int) in java.lang.Integer has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[2117,24] Integer(int) in java.lang.Integer has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[2128,29] Integer(int) in java.lang.Integer has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[2128,45] Integer(int) in java.lang.Integer has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONObjectTest.java:[2128,61] Integer(int) in java.lang.Integer has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONArrayTest.java:[371,17] Double(double) in java.lang.Double has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONArrayTest.java:[373,17] Double(double) in java.lang.Double has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONArrayTest.java:[375,17] Float(float) in java.lang.Float has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONArrayTest.java:[378,17] Integer(int) in java.lang.Integer has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONArrayTest.java:[[38](https://github.com/stleary/JSON-java/actions/runs/6007074183/job/16416765888?pr=741#step:5:39)0,17] Integer(int) in java.lang.Integer has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONArrayTest.java:[388,17] Long(long) in java.lang.Long has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONArrayTest.java:[[39](https://github.com/stleary/JSON-java/actions/runs/6007074183/job/16416765888?pr=741#step:5:40)0,17] Long(long) in java.lang.Long has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONArrayTest.java:[548,17] Double(double) in java.lang.Double has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONArrayTest.java:[550,17] Double(double) in java.lang.Double has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONArrayTest.java:[552,12] Double(double) in java.lang.Double has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONArrayTest.java:[562,17] Float(double) in java.lang.Float has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONArrayTest.java:[564,17] Float(float) in java.lang.Float has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONArrayTest.java:[566,12] Float(float) in java.lang.Float has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONArrayTest.java:[578,17] Double(double) in java.lang.Double has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONArrayTest.java:[580,12] Double(double) in java.lang.Double has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONArrayTest.java:[583,17] Integer(int) in java.lang.Integer has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONArrayTest.java:[585,17] Integer(int) in java.lang.Integer has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONArrayTest.java:[1014,17] Double(double) in java.lang.Double has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONArrayTest.java:[1017,17] Integer(int) in java.lang.Integer has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONArrayTest.java:[1019,17] Integer(int) in java.lang.Integer has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONArrayTest.java:[1028,17] Long(long) in java.lang.Long has been deprecated and marked for removal\r\nWarning:  /home/runner/work/JSON-java/JSON-java/src/test/java/org/json/junit/JSONArrayTest.java:[1030,17] Long(long) in java.lang.Long has been deprecated and marked for removal\r\n```\n\nRequired pre-prompt:\nMANDATORY OUTPUT FORMAT:\nFollow STRICTLY the response_type specification below:\n{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.\nNo markdown and no extra text outside this format.\n\nTask:\nIdentify the Java class file paths impacted by the issue resolution. Use only paths ending with .java in the required JSON schema."
-    },
-    {
-      "issue_number": 771,
-      "issue_title": "Logic to exclude object keys that are themselves objects is imperfect",
-      "issue_url": "https://github.com/stleary/JSON-java/issues/771",
-      "status": "ok",
-      "error": null,
-      "query": "Issue title:\nLogic to exclude object keys that are themselves objects is imperfect\n\nIssue description:\n`JSONObject` contains [this logic](https://github.com/stleary/JSON-java/blob/01727fd0ed00c1f1f5582bdc97244356ac029f3b/src/main/java/org/json/JSONObject.java#L218-L222) to prevent a key in a JSON object from being another JSON object or an array:\r\n```java\r\n            case '{':\r\n            case '[':\r\n                if(prev=='{') {\r\n                    throw x.syntaxError(\"A JSON Object can not directly nest another JSON Object or JSON Array.\");\r\n                }\r\n```\r\nHowever this doesn't cover all cases. For example, `JSONObject` currently accepts this string:\r\n```\r\n{\"a\":1, [{\"b\": 2}]: 3}\r\n```\r\nwhich it interprets as an object with two keys, one that is the string `a` and one that is the string `[{\"b\":2}]`.\r\n\r\nStrict JSON, of course, only accepts string literals as keys in objects. JSON-java is more liberal, but it does balk at nested objects since the fix for #654. The example above suggests that that fix was incomplete. I think it would make sense to disallow nested objects or arrays as keys always. They're not valid JSON and it's unlikely that anyone is relying on them for legitimate purposes. Meanwhile they can straightforwardly be used for DoS attacks, similar to #654 and #758.\r\n\r\nI have a proposed fix which I will send shortly.\n\nRequired pre-prompt:\nMANDATORY OUTPUT FORMAT:\nFollow STRICTLY the response_type specification below:\n{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.\nNo markdown and no extra text outside this format.\n\nTask:\nIdentify the Java class file paths impacted by the issue resolution. Use only paths ending with .java in the required JSON schema.",
-      "expected_java_files": [
-        "org/json/JSONObject.java",
-        "org/json/JSONTokener.java",
-        "src/main/java/org/json/JSONObject.java",
-        "src/main/java/org/json/JSONTokener.java",
-        "src/test/java/org/json/junit/JSONArrayTest.java",
-        "src/test/java/org/json/junit/JSONObjectTest.java"
-      ],
-      "expected_java_files_count": 6,
-      "predicted_classes": [
-        "path:jsonobject.java"
-      ],
-      "predicted_classes_count": 1,
-      "true_positives": 0,
-      "false_positives": 1,
-      "false_negatives": 6,
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1": 0.0,
-      "command": [
-        "/Users/benoit.verhaeghe/Documents/AI4Code/GraphRAG/graphrag_json-java_moose/.venv/bin/graphrag",
-        "query",
-        "--root",
-        ".",
-        "--method",
-        "drift",
-        "--data",
-        "./output",
-        "--response-type",
-        "{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.",
-        "Issue title:\nLogic to exclude object keys that are themselves objects is imperfect\n\nIssue description:\n`JSONObject` contains [this logic](https://github.com/stleary/JSON-java/blob/01727fd0ed00c1f1f5582bdc97244356ac029f3b/src/main/java/org/json/JSONObject.java#L218-L222) to prevent a key in a JSON object from being another JSON object or an array:\r\n```java\r\n            case '{':\r\n            case '[':\r\n                if(prev=='{') {\r\n                    throw x.syntaxError(\"A JSON Object can not directly nest another JSON Object or JSON Array.\");\r\n                }\r\n```\r\nHowever this doesn't cover all cases. For example, `JSONObject` currently accepts this string:\r\n```\r\n{\"a\":1, [{\"b\": 2}]: 3}\r\n```\r\nwhich it interprets as an object with two keys, one that is the string `a` and one that is the string `[{\"b\":2}]`.\r\n\r\nStrict JSON, of course, only accepts string literals as keys in objects. JSON-java is more liberal, but it does balk at nested objects since the fix for #654. The example above suggests that that fix was incomplete. I think it would make sense to disallow nested objects or arrays as keys always. They're not valid JSON and it's unlikely that anyone is relying on them for legitimate purposes. Meanwhile they can straightforwardly be used for DoS attacks, similar to #654 and #758.\r\n\r\nI have a proposed fix which I will send shortly.\n\nRequired pre-prompt:\nMANDATORY OUTPUT FORMAT:\nFollow STRICTLY the response_type specification below:\n{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.\nNo markdown and no extra text outside this format.\n\nTask:\nIdentify the Java class file paths impacted by the issue resolution. Use only paths ending with .java in the required JSON schema."
-      ],
-      "request_url": null,
-      "request_payload": null,
-      "llm_content": null,
-      "raw_response": "{\"classes\":[{\"path\":\"org.json.JSONObject.java\"}]}",
-      "in_repo_only": {
-        "expected_java_files": [
-          "src/main/java/org/json/JSONObject.java",
-          "src/main/java/org/json/JSONTokener.java",
-          "src/test/java/org/json/junit/JSONArrayTest.java",
-          "src/test/java/org/json/junit/JSONObjectTest.java"
-        ],
-        "expected_java_files_count": 4,
-        "true_positives": 1,
-        "false_positives": 0,
-        "false_negatives": 3,
-        "precision": 1.0,
-        "recall": 0.25,
-        "f1": 0.4
-      },
-      "prompt_exact_passed_to_graphrag_llm": "Issue title:\nLogic to exclude object keys that are themselves objects is imperfect\n\nIssue description:\n`JSONObject` contains [this logic](https://github.com/stleary/JSON-java/blob/01727fd0ed00c1f1f5582bdc97244356ac029f3b/src/main/java/org/json/JSONObject.java#L218-L222) to prevent a key in a JSON object from being another JSON object or an array:\r\n```java\r\n            case '{':\r\n            case '[':\r\n                if(prev=='{') {\r\n                    throw x.syntaxError(\"A JSON Object can not directly nest another JSON Object or JSON Array.\");\r\n                }\r\n```\r\nHowever this doesn't cover all cases. For example, `JSONObject` currently accepts this string:\r\n```\r\n{\"a\":1, [{\"b\": 2}]: 3}\r\n```\r\nwhich it interprets as an object with two keys, one that is the string `a` and one that is the string `[{\"b\":2}]`.\r\n\r\nStrict JSON, of course, only accepts string literals as keys in objects. JSON-java is more liberal, but it does balk at nested objects since the fix for #654. The example above suggests that that fix was incomplete. I think it would make sense to disallow nested objects or arrays as keys always. They're not valid JSON and it's unlikely that anyone is relying on them for legitimate purposes. Meanwhile they can straightforwardly be used for DoS attacks, similar to #654 and #758.\r\n\r\nI have a proposed fix which I will send shortly.\n\nRequired pre-prompt:\nMANDATORY OUTPUT FORMAT:\nFollow STRICTLY the response_type specification below:\n{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.\nNo markdown and no extra text outside this format.\n\nTask:\nIdentify the Java class file paths impacted by the issue resolution. Use only paths ending with .java in the required JSON schema."
     },
     {
       "issue_number": 811,
@@ -2347,57 +1940,6 @@
       "prompt_exact_passed_to_graphrag_llm": "Issue title:\nAll unit tests must pass in strict mode\n\nIssue description:\nThe unit tests should yield the same result for default and strict mode parsing. \r\nTests may fail for the following reasons:\r\n* The test data inadvertently does not include double quotes around some string values. These should be fixed.\r\n* The test is specifically intended to test the parsing of unquoted chars. These should be omitted from the strict mode test run. \r\n* The test has specific conditions (e.g. working with unquoted strings for CDL or XML testing) that are impacted by the strict mode parser changes.\r\n\r\nThe unit tests will be updated as a separate issue from #887 and #888. After merging the unit test fixes, the review of strict mode may continue.\n\nRequired pre-prompt:\nMANDATORY OUTPUT FORMAT:\nFollow STRICTLY the response_type specification below:\n{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.\nNo markdown and no extra text outside this format.\n\nTask:\nIdentify the Java class file paths impacted by the issue resolution. Use only paths ending with .java in the required JSON schema."
     },
     {
-      "issue_number": 893,
-      "issue_title": "Update JsonPath version",
-      "issue_url": "https://github.com/stleary/JSON-java/issues/893",
-      "status": "ok",
-      "error": null,
-      "query": "Issue title:\nUpdate JsonPath version\n\nIssue description:\nTest dependency JsonPath 2.4.0 [seems to have](https://mvnrepository.com/artifact/com.jayway.jsonpath/json-path/2.4.0) 1 direct vulnerability and 58 transitive vulnerabilities.\r\nCan it be updated to 2.9.0 (which has no vulnerabilities as of today) for the next release?\r\nThank you!\n\nRequired pre-prompt:\nMANDATORY OUTPUT FORMAT:\nFollow STRICTLY the response_type specification below:\n{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.\nNo markdown and no extra text outside this format.\n\nTask:\nIdentify the Java class file paths impacted by the issue resolution. Use only paths ending with .java in the required JSON schema.",
-      "expected_java_files": [
-        "src/main/java/dev/respark/licensegate/LicenseGate.java"
-      ],
-      "expected_java_files_count": 1,
-      "predicted_classes": [
-        "path:jsonarraytest.java",
-        "path:jsonstringertest.java"
-      ],
-      "predicted_classes_count": 2,
-      "true_positives": 0,
-      "false_positives": 2,
-      "false_negatives": 1,
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1": 0.0,
-      "command": [
-        "/Users/benoit.verhaeghe/Documents/AI4Code/GraphRAG/graphrag_json-java_moose/.venv/bin/graphrag",
-        "query",
-        "--root",
-        ".",
-        "--method",
-        "drift",
-        "--data",
-        "./output",
-        "--response-type",
-        "{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.",
-        "Issue title:\nUpdate JsonPath version\n\nIssue description:\nTest dependency JsonPath 2.4.0 [seems to have](https://mvnrepository.com/artifact/com.jayway.jsonpath/json-path/2.4.0) 1 direct vulnerability and 58 transitive vulnerabilities.\r\nCan it be updated to 2.9.0 (which has no vulnerabilities as of today) for the next release?\r\nThank you!\n\nRequired pre-prompt:\nMANDATORY OUTPUT FORMAT:\nFollow STRICTLY the response_type specification below:\n{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.\nNo markdown and no extra text outside this format.\n\nTask:\nIdentify the Java class file paths impacted by the issue resolution. Use only paths ending with .java in the required JSON schema."
-      ],
-      "request_url": null,
-      "request_payload": null,
-      "llm_content": null,
-      "raw_response": "{\"classes\":[{\"path\":\"JSONArrayTest.java\"},{\"path\":\"JSONStringerTest.java\"}]}",
-      "in_repo_only": {
-        "expected_java_files": [],
-        "expected_java_files_count": 0,
-        "true_positives": 0,
-        "false_positives": 2,
-        "false_negatives": 0,
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0
-      },
-      "prompt_exact_passed_to_graphrag_llm": "Issue title:\nUpdate JsonPath version\n\nIssue description:\nTest dependency JsonPath 2.4.0 [seems to have](https://mvnrepository.com/artifact/com.jayway.jsonpath/json-path/2.4.0) 1 direct vulnerability and 58 transitive vulnerabilities.\r\nCan it be updated to 2.9.0 (which has no vulnerabilities as of today) for the next release?\r\nThank you!\n\nRequired pre-prompt:\nMANDATORY OUTPUT FORMAT:\nFollow STRICTLY the response_type specification below:\n{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.\nNo markdown and no extra text outside this format.\n\nTask:\nIdentify the Java class file paths impacted by the issue resolution. Use only paths ending with .java in the required JSON schema."
-    },
-    {
       "issue_number": 901,
       "issue_title": "JSONArray has a bug when calling addAll with a collection (infinite recursion)",
       "issue_url": "https://github.com/stleary/JSON-java/issues/901",
@@ -2623,59 +2165,6 @@
         "f1": 0.5714285714285715
       },
       "prompt_exact_passed_to_graphrag_llm": "Issue title:\nRequest: Release Notes 20241224: add missing \"Improve toString Performance\"\n\nIssue description:\nThank you for releasing a new version as Christmas present this year.\r\n\r\nI noticed that in the [release notes of version 20241224](https://github.com/stleary/JSON-java/releases/tag/20241224) my PR for [Improving toString Performance](https://github.com/stleary/JSON-java/pull/867) is missing. It would be nice if you could add it to the release notes. Also this version is not yet marked as the \"latest\" version.\r\n\r\nSpeaking of it, I was a little bit confused that you rejected my other contribution to [improve String parsing performance](https://github.com/stleary/JSON-java/pull/916), as it is related to my first contribution mentioned above and makes the whole use case of the performance improvement complete improving the parsing and serialization performance. I also read from [your one comment on the first PR](https://github.com/stleary/JSON-java/pull/867#issuecomment-1977486734) that you first expected an improvement on the parsing, which I wanted to contribute with my second PR.\r\n\r\n[The comment](https://github.com/stleary/JSON-java/issues/908#issue-2583243923) from @anshchauhan shows that there is interest in performance improvements and I would be very happy if you would reconsider to accept my PR to improve the parsing performance.\r\n\r\nRegards, and have a happy new year.\n\nRequired pre-prompt:\nMANDATORY OUTPUT FORMAT:\nFollow STRICTLY the response_type specification below:\n{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.\nNo markdown and no extra text outside this format.\n\nTask:\nIdentify the Java class file paths impacted by the issue resolution. Use only paths ending with .java in the required JSON schema."
-    },
-    {
-      "issue_number": 926,
-      "issue_title": "module-info missing in version 20241224",
-      "issue_url": "https://github.com/stleary/JSON-java/issues/926",
-      "status": "ok",
-      "error": null,
-      "query": "Issue title:\nmodule-info missing in version 20241224\n\nIssue description:\nVersion 20241224 is missing the module-info.java, so upgrading the version where a module already has `requires org.json` it fails to compile.\n\nRequired pre-prompt:\nMANDATORY OUTPUT FORMAT:\nFollow STRICTLY the response_type specification below:\n{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.\nNo markdown and no extra text outside this format.\n\nTask:\nIdentify the Java class file paths impacted by the issue resolution. Use only paths ending with .java in the required JSON schema.",
-      "expected_java_files": [
-        "src/main/java/org/json/CDL.java"
-      ],
-      "expected_java_files_count": 1,
-      "predicted_classes": [
-        "path:jsonarray.java",
-        "path:jsonarraytest.java"
-      ],
-      "predicted_classes_count": 2,
-      "true_positives": 0,
-      "false_positives": 2,
-      "false_negatives": 1,
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1": 0.0,
-      "command": [
-        "/Users/benoit.verhaeghe/Documents/AI4Code/GraphRAG/graphrag_json-java_moose/.venv/bin/graphrag",
-        "query",
-        "--root",
-        ".",
-        "--method",
-        "drift",
-        "--data",
-        "./output",
-        "--response-type",
-        "{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.",
-        "Issue title:\nmodule-info missing in version 20241224\n\nIssue description:\nVersion 20241224 is missing the module-info.java, so upgrading the version where a module already has `requires org.json` it fails to compile.\n\nRequired pre-prompt:\nMANDATORY OUTPUT FORMAT:\nFollow STRICTLY the response_type specification below:\n{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.\nNo markdown and no extra text outside this format.\n\nTask:\nIdentify the Java class file paths impacted by the issue resolution. Use only paths ending with .java in the required JSON schema."
-      ],
-      "request_url": null,
-      "request_payload": null,
-      "llm_content": null,
-      "raw_response": "{\"classes\":[{\"path\":\"org.json.JSONArray.java\"},{\"path\":\"org.json.junit.JSONArrayTest.java\"}]}",
-      "in_repo_only": {
-        "expected_java_files": [
-          "src/main/java/org/json/CDL.java"
-        ],
-        "expected_java_files_count": 1,
-        "true_positives": 0,
-        "false_positives": 2,
-        "false_negatives": 1,
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0
-      },
-      "prompt_exact_passed_to_graphrag_llm": "Issue title:\nmodule-info missing in version 20241224\n\nIssue description:\nVersion 20241224 is missing the module-info.java, so upgrading the version where a module already has `requires org.json` it fails to compile.\n\nRequired pre-prompt:\nMANDATORY OUTPUT FORMAT:\nFollow STRICTLY the response_type specification below:\n{\"classes\":[{\"path\":\"<java_file_path>.java\"}]}. No markdown, no explanation, no extra keys.\nNo markdown and no extra text outside this format.\n\nTask:\nIdentify the Java class file paths impacted by the issue resolution. Use only paths ending with .java in the required JSON schema."
     },
     {
       "issue_number": 927,
